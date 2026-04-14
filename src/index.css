@@ -1,0 +1,80 @@
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: gray;
+
+}
+
+ .card{
+    background: #fff;
+    border-radius: 25px;
+    padding: 28px 30px;
+    width: 600px;
+    height: 500px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.15); 
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+
+} 
+.header h2 {
+    font-size: 24px;
+    color: #333;
+    margin: 0;
+}
+.logo img{
+    height: 50px;
+    margin-left: 30px;
+}
+.card label{
+    display: block;
+    font-size: 25px;
+    font-weight: 500;
+    color: #9abaf1;
+    margin-bottom: 10px;
+    margin-top: 5px;
+
+}
+.card input{
+    width: 100%;
+    padding: 10px ;
+    font-size: 16px;
+    border: 1px solid #5c9ff7;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    
+}
+.expiry {
+    gap: 15px;
+   margin-bottom: 70px;
+   font-size: 15px;
+   
+}
+    
+.cvv{
+    font-size: 16px;
+    margin-top: 30px;
+    width: 100px;
+    
+    
+}
+button{
+    width: 150px;
+    padding: 12px;
+    font-size: 18px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+   
+}
+
+   
+
